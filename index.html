@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{Project Name}</title>
+
+    <!-- SEO -->
+    <meta property="og:title" content="" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="" />
+    <meta property="og:description" content="" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="img/logo/favicon.jpg" sizes="16x16" />
+
+    <!-- Bootstrap CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous" />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+      integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+      crossorigin="anonymous"></script>
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css"
+      rel="stylesheet" />
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+
+    <!-- Fancy Box CDN -->
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+
+    <!-- AOS Animation Library -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <!-- EmailJS CDN -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="js/mail.js"></script>
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet" />
+
+    <!-- Custom CSS & JS  -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/gal2.css" />
+    <script defer src="js/script.js"></script>
+  </head>
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#main-navbar"
+    data-bs-root-margin="0px 0px -50%"
+    data-bs-smooth-scroll="true"
+    class="scrollspy"
+    tabindex="0"
+    data-offset="1">
+    <!-- Header Starts  -->
+    <header class="fixed-top shadow-sm">
+      <nav
+        class="navbar navbar-expand-lg mx-auto"
+        style="background-color: #ffffff"
+        id="main-navbar">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">
+            <img
+              src="img/logo/logo.png"
+              srcset="img/logo/logo.svg"
+              alt="Logo"
+              height="50px"
+              style="padding-left: 10%" />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"> </span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="#slider_section">
+                  <i class="fa-solid fa-house nav-icon"></i>
+                  <span class="d-sm-inline"> Home </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#overview_section">
+                  <i class="fa-solid fa-coins nav-icon"></i>
+                  <span class="d-sm-inline"> Overview </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#gallery_section">
+                  <i class="fa-solid fa-images nav-icon"></i>
+                  <span class="d-sm-inline"> Gallery </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#configuration_section">
+                  <i class="fa-solid fa-sliders nav-icon"></i>
+                  <span class="d-sm-inline"> Configuration </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#amenities_section">
+                  <i class="fa-solid fa-wifi nav-icon"></i>
+                  <span class="d-sm-inline"> Amenities </span>
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#location_section">
+                  <i class="fa-solid fa-map-location nav-icon"></i>
+                  <span class="d-sm-inline"> Location </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about_section">
+                  <i class="fa-solid fa-user nav-icon"></i>
+                  <span class="d-sm-inline"> About Us </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Header Ends  -->
+    <main>
+      <!-- Slider Section -->
+      <section id="slider_section">
+        <!--  Slider -->
+        <div
+          id="carousel-Indicators"
+          class="carousel slide desktop-slider"
+          data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carousel-Indicators"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"></button>
+            <button
+              type="button"
+              data-bs-target="#carousel-Indicators"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                class="d-block w-100 banner1"
+                width="100%"
+                src="img/banners/KK2-Banner_1920x945.webp"
+                alt="Banner1" />
+            </div>
+            <div class="carousel-item">
+              <img
+                class="d-block w-100 banner2"
+                width="100%"
+                src="img/banners/KK3-Banner_1920x945.webp"
+                alt="Banner2" />
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carousel-Indicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carousel-Indicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+      <!-- Slider Section Ends -->
+
+      <!-- Overview Section  -->
+      <section id="overview_section" class="container-fluid p-4">
+        <div class="background_img"></div>
+        <div class="section_heading">
+          <h2 class="section-heading text-center text-uppercase">
+            Welcome To Invicta Ulwe
+          </h2>
+        </div>
+
+        <div class="row mt-4 justify-content-center text-center">
+          <div
+            class="col-12 col-md-6 overview_img"
+            data-aos="zoom-in"
+            data-aos-delay="200">
+            <img
+              src="./img/overview/overview.jpg"
+              alt=""
+              width="100%"
+              height="400px" />
+          </div>
+          <div class="col-12 col-md-6">
+            <p class="overview_text" data-aos="fade-left" data-aos-delay="400">
+              JP The Palace in Mira Road is a landmark of luxury living,
+              offering a blend of modern elegance and regal grandeur. Located in
+              the heart of JP North Garden City, this high-rise residential
+              development features meticulously designed 2, 3, and 4 BHK homes
+              that prioritize intelligent space utilization and superior
+              comfort. The project showcases an architectural masterpiece with a
+              magnificent façade and timeless design elements. Residents enjoy
+              access to 60,000 sq. ft. of recreational space and over 30
+              world-class amenities, including a spa, fitness center, clubhouse
+              (Club North Grande), private theatre, amphitheater, squash court,
+              swimming pool, and open-to-sky gym. Strategically located, The
+              Palace is well connected to the Western Express Highway, Mira Road
+              Railway Station, upcoming Kashimira Metro, and CSM International
+              Airport. Nearby conveniences include top schools, malls,
+              hospitals, and business parks. JP The Palace redefines
+              sophisticated urban living, offering a refined lifestyle enveloped
+              in comfort and exclusivity, making it a crown jewel of Mira Road.
+            </p>
+            <button
+              class="btn btn-outline-dark download_btn"
+              data-bs-toggle="modal"
+              data-bs-target="#popupModal"
+              data-modal-title="Download Brochure">
+              <i class="fa-solid fa-download nav-icon"></i> Download Brochure
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Overview Section Ends -->
+
+      <!-- Gallery Section Starts -->
+      <section id="gallery_section" class="container-fluid py-3">
+        <div class="section_heading">
+          <h2 class="section-heading text-center text-uppercase text-white">
+            Gallery
+          </h2>
+        </div>
+        <div class="section-content">
+          <div class="container my-5 pb-3">
+            <div class="row">
+              <div class="col-md-3">
+                <div class="gall" data-aos="zoom-in" data-aos-delay="100">
+                  <img
+                    src="img/gallery/gallery_1.webp"
+                    class="img-fluid"
+                    data-fancybox="gallery"
+                    data-src="img/gallery/gallery_1.webp" />
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="gall" data-aos="zoom-in" data-aos-delay="200">
+                  <img
+                    src="img/gallery/gallery_2.webp"
+                    class="img-fluid"
+                    data-fancybox="gallery"
+                    data-src="img/gallery/gallery_2.webp" />
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="gall" data-aos="zoom-in" data-aos-delay="300">
+                  <img
+                    src="img/gallery/gallery_3.webp"
+                    class="img-fluid"
+                    data-fancybox="gallery"
+                    data-src="img/gallery/gallery_3.webp" />
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="gall" data-aos="zoom-in" data-aos-delay="400">
+                  <img
+                    src="img/gallery/gallery_4.webp"
+                    class="img-fluid"
+                    data-fancybox="gallery"
+                    data-src="img/gallery/gallery_4.webp" />
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="gall" data-aos="zoom-in" data-aos-delay="800">
+                  <img
+                    src="img/gallery/gallery_5.webp"
+                    class="img-fluid"
+                    data-fancybox="gallery"
+                    data-src="img/gallery/gallery_5.webp" />
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="gall" data-aos="zoom-in" data-aos-delay="700">
+                  <img
+                    src="img/gallery/gallery_6.webp"
+                    class="img-fluid"
+                    data-fancybox="gallery"
+                    data-src="img/gallery/gallery_6.webp" />
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="gall" data-aos="zoom-in" data-aos-delay="600">
+                  <img
+                    src="img/gallery/gallery_7.webp"
+                    class="img-fluid"
+                    data-fancybox="gallery"
+                    data-src="img/gallery/gallery_9.webp" />
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="gall" data-aos="zoom-in" data-aos-delay="500">
+                  <img
+                    src="img/gallery/gallery_8.webp"
+                    class="img-fluid"
+                    data-fancybox="gallery"
+                    data-src="img/gallery/gallery_10.webp" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--Gallery Section Ends -->
+
+      <!-- Configuration Section -->
+      <section id="configuration_section" class="container p-4 mt-3">
+        <div class="section_heading">
+          <h2 class="section-heading text-center text-uppercase">
+            Configuration
+          </h2>
+        </div>
+
+        <div class="location_features_section m-3">
+          <div>
+            <!-- Nav Links Configuration -->
+            <ul class="nav nav-pills mb-3" id="pills-tabloc" role="tablist">
+              <li class="nav-item">
+                <a
+                  class="nav-link text-uppercase ami-tab active"
+                  id="pills-loc-0"
+                  data-bs-toggle="pill"
+                  data-bs-target="#loc-0"
+                  role="tab"
+                  aria-controls="loc-0"
+                  aria-selected="true">
+                  2 BHK
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link text-uppercase ami-tab"
+                  id="pills-loc-1"
+                  data-bs-toggle="pill"
+                  data-bs-target="#loc-1"
+                  role="tab"
+                  aria-controls="loc-1"
+                  aria-selected="false">
+                  3 BHK
+                </a>
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link text-uppercase ami-tab"
+                  id="pills-loc-2"
+                  data-bs-toggle="pill"
+                  data-bs-target="#loc-2"
+                  role="tab"
+                  aria-controls="loc-2"
+                  aria-selected="false">
+                  4 BHK
+                </a>
+              </li>
+              <!-- 
+              <li class="nav-item">
+                <a
+                  class="nav-link text-uppercase ami-tab"
+                  id="pills-loc-3"
+                  data-bs-toggle="pill"
+                  data-bs-target="#loc-3"
+                  role="tab"
+                  aria-controls="loc-3"
+                  aria-selected="false">
+                  (Shop) Ground Floor
+                </a>
+              </li> -->
+            </ul>
+          </div>
+
+          <!-- Features Tab Content -->
+          <div class="tab-content" id="pills-tablocContent">
+            <div
+              class="tab-pane fade show active"
+              id="loc-0"
+              role="tabpanel"
+              aria-labelledby="pills-loc-0"
+              tabindex="0">
+              <!-- 1 BHK  -->
+              <div class="container plans_cont card">
+                <div class="row">
+                  <div
+                    class="col-12 col-md-6 plan_img"
+                    data-aos="zoom-in"
+                    data-aos-delay="100">
+                    <img
+                      class="img-fluid floor-plan"
+                      src="img/plans/3bhk.webp"
+                      alt="" />
+                  </div>
+                  <div class="col-12 col-md-6 mt-5 floor-plan-details">
+                    <h3 class="plans_title">2 BHK</h3>
+
+                    <ul>
+                      <li>
+                        <p class="fs-5 m-0 p-0"><b>Area: </b> 650-800 Sq.ft.</p>
+                      </li>
+                      <li>
+                        <p class="fs-5 m-0 p-0">
+                          <b>Price: </b> ₹ 1.15 Cr* Onwards
+                        </p>
+                      </li>
+                      <li>
+                        <p class="fs-5 m-0 p-0"><b>Possession: </b> Soon</p>
+                      </li>
+                    </ul>
+                    <p>
+                      <button
+                        class="btn btn-outline-dark download_btn text-center"
+                        data-modal-title="Download Brochure"
+                        data-bs-toggle="modal"
+                        data-bs-target="#popupModal"
+                        data-aos="fade-up"
+                        data-aos-delay="400">
+                        <i class="fa-solid fa-download nav-icon"></i> Download
+                        Brochure
+                      </button>
+                      <button
+                        class="btn btn-outline-dark download_btn text-center"
+                        data-modal-title="Open All Floor Plans"
+                        data-bs-toggle="modal"
+                        data-bs-target="#popupModal"
+                        data-aos="fade-up"
+                        data-aos-delay="600">
+                        <i class="fa-solid fa-folder-open nav-icon"></i> Open
+                        All Floor Plans
+                      </button>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="tab-pane fade"
+              id="loc-1"
+              role="tabpanel"
+              aria-labelledby="pills-loc-1"
+              tabindex="1">
+              <!-- 2 BHK  -->
+              <div class="container plans_cont card">
+                <div class="row">
+                  <div class="col-12 col-md-6 plan_img">
+                    <img
+                      class="img-fluid floor-plan"
+                      src="img/plans/3bhk.webp"
+                      alt="" />
+                  </div>
+                  <div class="col-12 col-md-6 mt-5 floor-plan-details">
+                    <h3 class="plans_title">3 BHK</h3>
+
+                    <ul>
+                      <li>
+                        <p class="fs-5 m-0 p-0">
+                          <b>Area: </b> 900-1200 Sq.ft.
+                        </p>
+                      </li>
+                      <li>
+                        <p class="fs-5 m-0 p-0">
+                          <b>Price: </b> ₹ 1.60 Cr* Onwards
+                        </p>
+                      </li>
+                      <li>
+                        <p class="fs-5 m-0 p-0"><b>Possession: </b> Soon</p>
+                      </li>
+                    </ul>
+                    <p>
+                      <button
+                        class="btn btn-outline-dark download_btn text-center"
+                        data-modal-title="Download Brochure"
+                        data-bs-toggle="modal"
+                        data-bs-target="#popupModal"
+                        data-aos="fade-up"
+                        data-aos-delay="400">
+                        <i class="fa-solid fa-download nav-icon"></i> Download
+                        Brochure
+                      </button>
+                      <button
+                        class="btn btn-outline-dark download_btn text-center"
+                        data-modal-title="Open All Floor Plans"
+                        data-bs-toggle="modal"
+                        data-bs-target="#popupModal"
+                        data-aos="fade-up"
+                        data-aos-delay="600">
+                        <i class="fa-solid fa-folder-open nav-icon"></i> Open
+                        All Floor Plans
+                      </button>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="tab-pane fade"
+              id="loc-2"
+              role="tabpanel"
+              aria-labelledby="pills-loc-2"
+              tabindex="2">
+              <!-- 3 BHK  -->
+              <div class="container plans_cont card">
+                <div class="row">
+                  <div class="col-12 col-md-6 plan_img">
+                    <img
+                      class="img-fluid floor-plan"
+                      src="img/plans/3bhk.webp"
+                      alt="" />
+                  </div>
+                  <div class="col-12 col-md-6 mt-5 floor-plan-details">
+                    <h3 class="plans_title">4 BHK</h3>
+
+                    <ul>
+                      <li>
+                        <p class="fs-5 m-0 p-0">
+                          <b>Area: </b> 1700-1800 Sq.ft.
+                        </p>
+                      </li>
+                      <li>
+                        <p class="fs-5 m-0 p-0">
+                          <b>Price: </b> ₹ 2.60 Cr* Onwards
+                        </p>
+                      </li>
+                      <li>
+                        <p class="fs-5 m-0 p-0"><b>Possession: </b> Soon</p>
+                      </li>
+                    </ul>
+                    <p>
+                      <button
+                        class="btn btn-outline-dark download_btn text-center"
+                        data-modal-title="Download Brochure"
+                        data-bs-toggle="modal"
+                        data-bs-target="#popupModal"
+                        data-aos="fade-up"
+                        data-aos-delay="400">
+                        <i class="fa-solid fa-download nav-icon"></i> Download
+                        Brochure
+                      </button>
+                      <button
+                        class="btn btn-outline-dark download_btn text-center"
+                        data-modal-title="Open All Floor Plans"
+                        data-bs-toggle="modal"
+                        data-bs-target="#popupModal"
+                        data-aos="fade-up"
+                        data-aos-delay="600">
+                        <i class="fa-solid fa-folder-open nav-icon"></i> Open
+                        All Floor Plans
+                      </button>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="tab-pane fade"
+              id="loc-3"
+              role="tabpanel"
+              aria-labelledby="pills-loc-3"
+              tabindex="3">
+              <!-- Shop  -->
+              <div class="container plans_cont card">
+                <div class="row">
+                  <div class="col-12 col-md-6 plan_img">
+                    <img
+                      class="img-fluid floor-plan"
+                      src="img/plans/3bhk.webp"
+                      alt="" />
+                  </div>
+                  <div class="col-12 col-md-6 mt-5 floor-plan-details">
+                    <h3 class="plans_title">SHOP - Ground Floor</h3>
+
+                    <ul>
+                      <li>
+                        <p class="fs-5 m-0 p-0"><b>Area: </b>715 - 1090 Sqft</p>
+                      </li>
+                      <li>
+                        <p class="fs-5 m-0 p-0"><b>Price: </b> On Request</p>
+                      </li>
+                      <li>
+                        <p class="fs-5 m-0 p-0"><b>Possession: </b> Soon</p>
+                      </li>
+                    </ul>
+                    <p>
+                      <button
+                        class="btn btn-outline-dark download_btn text-center"
+                        data-bs-toggle="modal"
+                        data-bs-target="#popupModal">
+                        <i class="fa-solid fa-download nav-icon"></i> Download
+                        Brochure
+                      </button>
+                      <button
+                        class="btn btn-outline-dark download_btn text-center"
+                        data-bs-toggle="modal"
+                        data-bs-target="#popupModal">
+                        <i class="fa-solid fa-folder-open nav-icon"></i> Open
+                        All Floor Plans
+                      </button>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Configuration Section Ends -->
+
+      <!-- Amenities Section -->
+      <section id="amenities_section" class="container-fluid p-4 mt-4 bg-white">
+        <div class="section_heading">
+          <h2 class="section-heading text-center text-uppercase text-white">
+            Amenities
+          </h2>
+        </div>
+        <div class="container">
+          <div class="row">
+            <div class="col-md-4 mt-3">
+              <div class="crystal-card">
+                <div class="crystal-content">
+                  <div class="amenity-icon">
+                    <i class="fa-solid fa-building"></i>
+                  </div>
+                  <h3 class="crystal-title">Grand Lobby & Entrance</h3>
+                  <p class="crystal-subtitle">
+                    A grand double-height lobby adorned with luxurious seating,
+                    intricate design elements, and exquisitely crafted
+                    interiors, radiating elegance and sophistication.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mt-3">
+              <div class="crystal-card">
+                <div class="crystal-content">
+                  <div class="amenity-icon">
+                    <i class="fa-solid fa-bed"></i>
+                  </div>
+                  <h3 class="crystal-title">Luxurious Bedrooms</h3>
+                  <p class="crystal-subtitle">
+                    An elegantly designed bedroom with expansive windows,
+                    premium furnishings, and a tranquil ambiance, offering a
+                    perfect blend of luxury and comfort.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mt-3">
+              <div class="crystal-card">
+                <div class="crystal-content">
+                  <div class="amenity-icon">
+                    <i class="fa-solid fa-dumbbell"></i>
+                  </div>
+                  <h3 class="crystal-title">State-of-the-Art Gym</h3>
+                  <p class="crystal-subtitle">
+                    Experience holistic growth with a focus on spiritual and
+                    physical well-being. Shape your fitness routine and find a
+                    healthier you.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mt-3">
+              <div class="crystal-card">
+                <div class="crystal-content">
+                  <div class="amenity-icon">
+                    <i class="fa-solid fa-mug-saucer"></i>
+                  </div>
+                  <h3 class="crystal-title">Cafe & Lounge</h3>
+                  <p class="crystal-subtitle">
+                    Indulge in the aroma of freshly brewed coffee at the cafe, a
+                    favourite spot for relaxation and conversations over a cup
+                    of coffee.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mt-3">
+              <div class="crystal-card">
+                <div class="crystal-content">
+                  <div class="amenity-icon">
+                    <i class="fa-solid fa-champagne-glasses"></i>
+                  </div>
+                  <h3 class="crystal-title">Leisure & Entertainment</h3>
+                  <p class="crystal-subtitle">
+                    An expansive venue designed to host unforgettable weddings,
+                    corporate gatherings, concerts, performances, and lively
+                    social celebrations with elegance and grandeur.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4 mt-3">
+              <div class="crystal-card">
+                <div class="crystal-content">
+                  <div class="amenity-icon">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                  </div>
+                  <h3 class="crystal-title">Health & Fitness</h3>
+                  <p class="crystal-subtitle">
+                    Jogging tracks and a gymnasium offer a comprehensive fitness
+                    experience, complemented by wellness amenities for
+                    rejuvenation.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location Section -->
+      <section id="location_section" class="location-section mt-4">
+        <div class="container">
+          <!-- <div class="section-title" data-aos="fade-up">
+            <h2>Location & Connectivity</h2>
+            <p>Perfectly positioned for convenience</p>
+          </div> -->
+
+          <div class="section_heading" data-aos="fade-up">
+            <h2 class="section-heading text-center text-uppercase pb-4">
+              Location & Connectivity
+            </h2>
+          </div>
+
+          <div class="row">
+            <div
+              class="col-12 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="200">
+              <div class="location-map">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15077.931448651003!2d72.85007196170488!3d19.130329677711302!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b7d3f89a23d1%3A0x5b3beba467faf648!2sJP%20Parkway!5e0!3m2!1sen!2sin!4v1747811478171!5m2!1sen!2sin"
+                  width="100%"
+                  height="100%"
+                  frameborder="0"
+                  style="border: 0"
+                  allowfullscreen=""
+                  aria-hidden="false"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  tabindex="0"></iframe>
+              </div>
+            </div>
+            <div
+              class="col-12 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="250">
+              <!-- Nav Pills -->
+              <ul class="nav nav-pills mb-3" id="pills-tabloc" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link active text-uppercase"
+                    id="pills-transit-tab"
+                    data-bs-toggle="pill"
+                    data-bs-target="#pills-transit"
+                    type="button"
+                    role="tab"
+                    aria-controls="pills-transit"
+                    aria-selected="true">
+                    Transit
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link text-uppercase"
+                    id="pills-education-tab"
+                    data-bs-toggle="pill"
+                    data-bs-target="#pills-education"
+                    type="button"
+                    role="tab"
+                    aria-controls="pills-education"
+                    aria-selected="false">
+                    Education
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link text-uppercase"
+                    id="pills-healthcare-tab"
+                    data-bs-toggle="pill"
+                    data-bs-target="#pills-healthcare"
+                    type="button"
+                    role="tab"
+                    aria-controls="pills-healthcare"
+                    aria-selected="false">
+                    Healthcare
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link text-uppercase"
+                    id="pills-leisure-tab"
+                    data-bs-toggle="pill"
+                    data-bs-target="#pills-leisure"
+                    type="button"
+                    role="tab"
+                    aria-controls="pills-leisure"
+                    aria-selected="false">
+                    Leisure
+                  </button>
+                </li>
+              </ul>
+
+              <!-- Tab Content -->
+              <div class="tab-content" id="pills-tabContent">
+                <!-- Transit Tab -->
+                <div
+                  class="tab-pane fade show active"
+                  id="pills-transit"
+                  role="tabpanel"
+                  aria-labelledby="pills-transit-tab">
+                  <!-- Insert Transit Cards Here (as-is from your original HTML) -->
+                  <!-- Metro -->
+                  <div class="location-card" data-point="metro">
+                    <div class="location-icon">
+                      <i class="fas fa-road"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">Mira Bhayandar Road</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 2.4 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 5 mins
+                    </div>
+                  </div>
+                  <div class="location-card" data-point="airport">
+                    <div class="location-icon">
+                      <i class="fas fa-train"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">Mira Road Station</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 4.3 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 15 mins
+                    </div>
+                  </div>
+
+                  <div class="location-card" data-point="highway">
+                    <div class="location-icon">
+                      <i class="fas fa-subway"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">Dahisar Metro</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 4.7 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 20 mins
+                    </div>
+                  </div>
+
+                  <div class="location-card" data-point="business">
+                    <div class="location-icon">
+                      <i class="fas fa-road"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">Ghodbunder Road</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 3.5 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 12 mins
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Education Tab -->
+                <div
+                  class="tab-pane fade"
+                  id="pills-education"
+                  role="tabpanel"
+                  aria-labelledby="pills-education-tab">
+                  <!-- School -->
+                  <div class="location-card" data-point="school">
+                    <div class="location-icon">
+                      <i class="fas fa-school"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">Jyothy Kendriya Vidyalaya</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 3.7 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 7 mins
+                    </div>
+                  </div>
+                  <div class="location-card" data-point="school">
+                    <div class="location-icon">
+                      <i class="fas fa-school"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">Delhi Public School</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 4.1 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 7 mins
+                    </div>
+                  </div>
+
+                  <div class="location-card" data-point="university">
+                    <div class="location-icon">
+                      <i class="fas fa-university"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">National Public School</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 4.2 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 15 mins
+                    </div>
+                  </div>
+
+                  <div class="location-card" data-point="university">
+                    <div class="location-icon">
+                      <i class="fas fa-school"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">BGS National School</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 5.2 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 15 mins
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Healthcare Tab -->
+                <div
+                  class="tab-pane fade"
+                  id="pills-healthcare"
+                  role="tabpanel"
+                  aria-labelledby="pills-healthcare-tab">
+                  <!-- Hospital -->
+                  <div class="location-card" data-point="hospital">
+                    <div class="location-icon">
+                      <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">
+                        Astra Super Speciality Hospital
+                      </h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 3.2 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 10 mins
+                    </div>
+                  </div>
+                  <div class="location-card" data-point="hospital">
+                    <div class="location-icon">
+                      <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">Apollo Hospital</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 4.1 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 15 mins
+                    </div>
+                  </div>
+                  <div class="location-card" data-point="hospital">
+                    <div class="location-icon">
+                      <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">Sagar Hospital</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 5.9 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 40 mins
+                    </div>
+                  </div>
+
+                  <div class="location-card" data-point="clinic">
+                    <div class="location-icon">
+                      <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">
+                        Vasai Multi Super Specialty Hospital
+                      </h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 5.4 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 15 mins
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Leisure Tab -->
+                <div
+                  class="tab-pane fade"
+                  id="pills-leisure"
+                  role="tabpanel"
+                  aria-labelledby="pills-leisure-tab">
+                  <!-- Mall -->
+                  <div class="location-card" data-point="mall">
+                    <div class="location-icon">
+                      <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">Forum Mall</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i>3 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 8 mins
+                    </div>
+                  </div>
+                  <div class="location-card" data-point="mall">
+                    <div class="location-icon">
+                      <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">Prime Spectrum Mall</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 6 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 15 mins
+                    </div>
+                  </div>
+
+                  <div class="location-card" data-point="park">
+                    <div class="location-icon">
+                      <i class="fas fa-tree"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">DMART</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 4 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 10 mins
+                    </div>
+                  </div>
+
+                  <div class="location-card" data-point="restaurant">
+                    <div class="location-icon">
+                      <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="location-info">
+                      <h4 class="location-name">The Big Market</h4>
+                      <p class="location-distance">
+                        <i class="fas fa-route"></i> 4.2 km away
+                      </p>
+                    </div>
+                    <div class="time-badge">
+                      <i class="fas fa-clock"></i> 10 mins
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Location Section End -->
+
+      <!-- Lead Capture Section -->
+      <section class="about-section m-0" id="about_section">
+        <div class="container">
+          <!-- <div class="row">
+            <div class="col-lg-12">
+              <h2 class="section-title" data-aos="fade-up">Get in Touch</h2>
+            </div>
+          </div> -->
+
+          <div class="section_heading pt-4" data-aos="fade-up">
+            <h2 class="section-heading text-center text-uppercase pb-4 pt-4">
+              Get in Touch
+            </h2>
+          </div>
+
+          <div class="row">
+            <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+              <div class="contact-form">
+                <h4 class="mb-4">Enquiry Form</h4>
+                <p class="mb-4">
+                  Have a question? We're here to help! Fill out the form and
+                  we'll get back to you shortly.
+                </p>
+                <!-- <h4 class="mb-4">Enquiry Form</h4> -->
+                <!-- Form -->
+                <div class="enquire-section">
+                  <div class="container">
+                    <form id="contact-form" class="text-center">
+                      <div class="mb-3">
+                        <label for="user_name" class="form-label">Name</label>
+                        <input
+                          type="text"
+                          class="form-control inputStyle shadow-none"
+                          name="user_name"
+                          id="user_name"
+                          placeholder="Name"
+                          autocomplete="off"
+                          required />
+                      </div>
+                      <div class="mb-3">
+                        <label for="user_email" class="form-label"
+                          >Email address</label
+                        >
+                        <input
+                          type="email"
+                          class="form-control inputStyle shadow-none"
+                          name="user_email"
+                          id="user_email"
+                          placeholder="Email Address"
+                          autocomplete="off" />
+                      </div>
+                      <div class="mb-3">
+                        <label for="contact_number" class="form-label"
+                          >Phone Number</label
+                        >
+                        <input
+                          type="tel"
+                          class="form-control inputStyle shadow-none"
+                          id="contact_number"
+                          name="contact_number"
+                          pattern="[0-9]{10}"
+                          placeholder="Phone Number"
+                          minlength="10"
+                          maxlength="10"
+                          oninvalid="setCustomValidity('Please enter a valid phone number. e.g., 12345-67890')"
+                          oninput="setCustomValidity('')"
+                          required />
+                      </div>
+                      <!-- <div class="mb-3">
+                        <select class="form-control" required>
+                          <option value="" disabled selected>
+                            Property Type*
+                          </option>
+                          <option value="1BHK">1 BHK</option>
+                          <option value="2BHK">2 BHK</option>
+                          <option value="3BHK">3 BHK</option>
+                        </select>
+                      </div> -->
+
+                      <div
+                        class="d-flex ps-1 pb-2"
+                        style="font-size: 9px; color: #bfbfbf">
+                        <input
+                          type="checkbox"
+                          checked=""
+                          required=""
+                          class="custom-control-input custom-control-input-green"
+                          id="privacy_check"
+                          data-gtm-form-interact-field-id="0" />
+
+                        <label
+                          class="ps-2 pb-2 custom-control-label"
+                          for="privacy_check">
+                          I consent to the use of my provided data in accordance
+                          with the
+                          <a
+                            href="privacy_policy.html"
+                            target="_blank"
+                            style="font: inherit; color: inherit"
+                            >privacy policy</a
+                          >.</label
+                        >
+                      </div>
+
+                      <button
+                        type="submit"
+                        class="btn btn-primary submit-btn w-100">
+                        Submit
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5" data-aos="fade-up" data-aos-delay="200">
+              <div
+                class="contact-info bg-white p-4 h-100 d-flex flex-column justify-content-center">
+                <h4 class="mb-4">Sales Office</h4>
+                <p>
+                  <i class="fas fa-map-marker-alt me-2 text-icon"></i> Lorem
+                  ipsum dolor sit amet consectetur adipisicing elit.
+                </p>
+                <p>
+                  <i class="fas fa-phone-alt me-2 text-icon"></i> +91 00000
+                  00000
+                </p>
+                <p>
+                  <i class="fas fa-envelope me-2 text-icon"></i>
+                  info@jppalace.com
+                </p>
+
+                <div class="mt-5 d-flex flex-column gap-3">
+                  <a
+                    href="#"
+                    class="btn btn-primary-estate mb-2"
+                    data-modal-title="Download Price Sheet"
+                    data-bs-toggle="modal"
+                    data-bs-target="#popupModal">
+                    <i class="fas fa-file-pdf me-2"></i> Download Price Sheet
+                  </a>
+                  <a
+                    href="#"
+                    class="btn btn-secondary-estate mb-2"
+                    data-modal-title="Schedule Site Visit"
+                    data-bs-toggle="modal"
+                    data-bs-target="#popupModal">
+                    <i class="fas fa-calendar-alt me-2"></i> Schedule Site Visit
+                  </a>
+                  <a href="tel:+91978564350" class="btn btn-secondary-estate">
+                    <i class="fas fa-phone me-2"></i> Talk to Sales Team
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--  -->
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="container text-center text-white">
+        <!-- <div class="d-flex justify-content-center">
+          <div class="qrcode">
+            <img src="img/logo/footer logo.png" />
+          </div>
+        </div> -->
+
+        <div class="">
+          <small>
+            <style>
+              .newlist {
+                list-style: none;
+                line-height: 25px;
+                padding-left: 22px;
+                text-align: center;
+              }
+              .newlist li:before {
+                content: "✓";
+                font-weight: 800;
+                margin-right: 10px;
+                font-size: 13px;
+                margin-left: -22px;
+              }
+            </style>
+            <ul class="newlist">
+              <li>
+                Project Registered under Government of India RERA Act 2016
+              </li>
+              <li>RERA Project Registration No:- -- -- -- --</li>
+              <li><b>Site Address: </b> -- -- -- --</li>
+            </ul>
+          </small>
+        </div>
+        <div>
+          <div>
+            <span>
+              Disclaimer: The contents of this Marketing ad including
+              photographs, images, designs, plans, specifications, layout,
+              height, dimensions, facilities, vegetation, features and
+              communication are merely an artistic impression and imagination
+              and may not have resemblance to actual project on site. The actual
+              and physical features, amenities and facilities in the Buildings
+              or the premises would be in accordance with plans and
+              specifications approved by the authorities and the agreement for
+              sale to be executed with the Promoter.
+            </span>
+            <span id="dots20" style="display: inline"></span>
+            <span id="more20" style="display: none">
+              <span>
+                For accurate and up-to-date information regarding services,
+                pricing, availability, and any other details, it is recommended
+                to contact us directly through the provided contact information
+                on this website. Thank you for visiting our website.
+              </span>
+            </span>
+            <br />
+            <span
+              class="read_more2"
+              onclick="toggleContent('dots20','more20', 'myBtn20')"
+              id="myBtn20">
+              Read More
+            </span>
+          </div>
+
+          <p class="pb-4 policy_links">
+            <a
+              href="privacy_policy.html"
+              target="_blank"
+              style="text-decoration: none">
+              Privacy Policy
+            </a>
+            |
+            <a
+              href="termsandcondition.html"
+              target="_blank"
+              style="text-decoration: none">
+              Terms And Conditions
+            </a>
+          </p>
+
+          <div class="mt-4">
+            <!-- <p>
+              Copyright © 2025 Invicta (Avianna Infra LLP). All RightsReserved.
+            </p> -->
+            <p class="pb-4 policy_links">
+              Designed & Developed by
+              <a
+                href="https://letsdigin.in/"
+                target="_blank"
+                style="text-decoration: none"
+                >DigIN Media</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lead Capture Modal Form -->
+    <div
+      class="modal fade"
+      id="popupModal"
+      tabindex="-1"
+      aria-labelledby="leadModalLabel"
+      aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="leadModalLabel">Enquire Now</h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"></button>
+          </div>
+          <!-- Modal Body -->
+          <div class="modal-body">
+            <div class="container text-center modal-logo">
+              <img src="img/logo/logo.svg" alt="" height="80px" />
+
+              <p class="mt-2">Register Here And Avail The Best Offers!!</p>
+            </div>
+            <div class="container">
+              <!--Enquire Form  -->
+              <div class="enquire-section">
+                <span class="d-block text-center fw-bold my-2">
+                  Get The Best Quote
+                </span>
+                <div class="container">
+                  <!-- Form -->
+                  <form id="contact-form-modal" class="text-center">
+                    <div class="mb-3">
+                      <label for="user_name_modal" class="form-label"
+                        >Name</label
+                      >
+                      <input
+                        type="text"
+                        class="form-control inputStyle shadow-none"
+                        name="user_name"
+                        id="user_name_modal"
+                        placeholder="Name *"
+                        autocomplete="off"
+                        required />
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="user_email_modal" class="form-label"
+                        >Email address</label
+                      >
+                      <input
+                        type="email"
+                        class="form-control inputStyle shadow-none"
+                        name="user_email"
+                        id="user_email_modal"
+                        placeholder="Email Address"
+                        autocomplete="off" />
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="contact_number_modal" class="form-label"
+                        >Phone Number</label
+                      >
+                      <input
+                        type="tel"
+                        class="form-control inputStyle shadow-none"
+                        name="contact_number"
+                        id="contact_number_modal"
+                        minlength="10"
+                        maxlength="10"
+                        pattern="[0-9]{10}"
+                        placeholder="Phone Number *"
+                        oninvalid="setCustomValidity('Please enter a valid phone number. e.g., 12345-67890')"
+                        oninput="setCustomValidity('')"
+                        required />
+                    </div>
+
+                    <div
+                      class="d-flex ps-1 pb-2"
+                      style="font-size: 9px; color: #bfbfbf">
+                      <input
+                        type="checkbox"
+                        checked=""
+                        required=""
+                        class="custom-control-input custom-control-input-green"
+                        id="privacy_check_modal"
+                        data-gtm-form-interact-field-id="0" />
+
+                      <label
+                        class="ps-2 pb-2 custom-control-label"
+                        for="privacy_check_modal">
+                        I consent to the use of my provided data in accordance
+                        with the
+                        <a
+                          href="privacy_policy.html"
+                          target="_blank"
+                          style="font: inherit; color: inherit"
+                          >privacy policy</a
+                        >.</label
+                      >
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn">
+                      Submit
+                    </button>
+                    <p class="m-2 form_norms">
+                      <span>
+                        Your contact details are safe with us. <br />
+                      </span>
+                      <span> Our team will be in touch with you soon.</span>
+                    </p>
+                  </form>
+                </div>
+
+                <!-- <div class="or">or</div> -->
+
+                <!-- <div class="slide-submit poppins-regular poppins-regular">
+                  <button
+                    id="slide-submit-btn"
+                    class="poppins-regular ui-draggable ui-draggable-handle"
+                    style="left: 0px; transition: 100ms linear">
+                    <img
+                      loading="lazy"
+                      alt="Delta Prestige"
+                      src="./img/extras/swipe-arrow.png" />
+                  </button>
+                  <label> Slide to connect on WhatsApp</label>
+                </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Footer Fixed Button -->
+    <div class="container-fluid fixed-bottom action-footer-container">
+      <ul class="nav nav-fill action-footer">
+        <li
+          class="nav-item ps-1"
+          data-bs-toggle="modal"
+          data-bs-target="#popupModal"
+          data-modal-title="Book Site Visit">
+          <a class="text-decoration-none">
+            <i class="fa-solid fa-taxi nav-icon"> </i> Site Visit
+          </a>
+        </li>
+        <li
+          class="nav-item ps-1"
+          data-bs-toggle="modal"
+          data-bs-target="#popupModal"
+          data-modal-title="Call Back">
+          <a class="text-decoration-none">
+            <i class="fa-solid fa-phone me-2"></i> Call Back
+          </a>
+        </li>
+        <li
+          class="nav-item"
+          data-bs-toggle="modal"
+          data-bs-target="#popupModal"
+          data-modal-title="Download Brochure">
+          <i class="fa-solid fa-download nav-icon"></i> Brochure
+        </li>
+      </ul>
+    </div>
+    <!-- Mobile Footer Fixed Button Ends -->
+  </body>
+</html>

@@ -1,0 +1,249 @@
+:root {
+  --colorPrimary: #1e000a;
+  --colorSecondary: #b59066;
+}
+
+.gall {
+  padding: 7px;
+  background-color: #f1f1f1;
+  box-shadow: rgba(14, 30, 37, 0.5) 0px 2px 4px 0px,
+    rgba(14, 30, 37, 0.5) 0px 2px 16px 0px;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+/* Magnetic hover effect */
+.gall:hover {
+  transform: translateY(-20px) rotateX(15deg) rotateY(5deg);
+  box-shadow: 0 30px 60px rgba(30, 0, 10, 0.3),
+    0 0 0 1px rgba(185, 144, 102, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  background: linear-gradient(145deg, #ffffff, #e6e6e6);
+}
+
+.gall img {
+  border-radius: 20px;
+  aspect-ratio: 4/3;
+  transition: all 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Image zoom with parallax */
+.gall:hover img {
+  transform: scale(1.25);
+  filter: brightness(1.15) contrast(1.1) saturate(1.3);
+}
+
+/* Animated gradient overlay */
+.gall::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    rgba(185, 144, 102, 0) 0%,
+    rgba(185, 144, 102, 0.8) 50%,
+    rgba(30, 0, 10, 0.9) 100%
+  );
+  opacity: 0;
+  transition: all 0.5s ease;
+  z-index: 2;
+  border-radius: 15px;
+}
+
+.gall:hover::before {
+  opacity: 1;
+  background: linear-gradient(
+    45deg,
+    rgba(185, 144, 102, 0.1) 0%,
+    rgba(185, 144, 102, 0.4) 50%,
+    rgba(30, 0, 10, 0.7) 100%
+  );
+}
+
+/* Floating particles effect */
+.gall::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  background: var(--colorSecondary);
+  border-radius: 50%;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0);
+  transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  z-index: 3;
+  box-shadow: 0 0 20px var(--colorSecondary),
+    20px 20px 0 rgba(185, 144, 102, 0.3), -20px -20px 0 rgba(185, 144, 102, 0.3),
+    20px -20px 0 rgba(185, 144, 102, 0.2), -20px 20px 0 rgba(185, 144, 102, 0.2);
+}
+
+.gall:hover::after {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Ripple effect */
+.gall {
+  background-image: radial-gradient(
+    circle at 50% 50%,
+    transparent 0%,
+    transparent 70%,
+    rgba(185, 144, 102, 0.1) 70%,
+    rgba(185, 144, 102, 0.1) 100%
+  );
+  background-size: 0% 0%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.gall:hover {
+  background-size: 300% 300%;
+  animation: ripple 0.8s ease-out;
+}
+
+@keyframes ripple {
+  0% {
+    background-size: 0% 0%;
+  }
+  100% {
+    background-size: 300% 300%;
+  }
+}
+
+/* 3D tilt effect with mouse tracking */
+.gall {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+/* Glowing border animation */
+.gall {
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+}
+
+.gall::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  background: linear-gradient(
+    45deg,
+    var(--colorSecondary),
+    transparent,
+    var(--colorPrimary),
+    transparent,
+    var(--colorSecondary)
+  );
+  border-radius: 15px;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: xor;
+  -webkit-mask-composite: xor;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  animation: borderRotate 3s linear infinite;
+}
+
+.gall:hover::before {
+  opacity: 1;
+}
+
+@keyframes borderRotate {
+  0% {
+    background: linear-gradient(
+      45deg,
+      var(--colorSecondary),
+      transparent,
+      var(--colorPrimary),
+      transparent,
+      var(--colorSecondary)
+    );
+  }
+  25% {
+    background: linear-gradient(
+      135deg,
+      var(--colorSecondary),
+      transparent,
+      var(--colorPrimary),
+      transparent,
+      var(--colorSecondary)
+    );
+  }
+  50% {
+    background: linear-gradient(
+      225deg,
+      var(--colorSecondary),
+      transparent,
+      var(--colorPrimary),
+      transparent,
+      var(--colorSecondary)
+    );
+  }
+  75% {
+    background: linear-gradient(
+      315deg,
+      var(--colorSecondary),
+      transparent,
+      var(--colorPrimary),
+      transparent,
+      var(--colorSecondary)
+    );
+  }
+  100% {
+    background: linear-gradient(
+      45deg,
+      var(--colorSecondary),
+      transparent,
+      var(--colorPrimary),
+      transparent,
+      var(--colorSecondary)
+    );
+  }
+}
+
+/* Staggered entrance animation */
+.gall {
+  animation: slideInUp 0.8s ease-out forwards;
+  animation-delay: calc(var(--index, 0) * 0.1s);
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px) rotateX(-15deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotateX(0);
+  }
+}
+
+/* Enhanced focus states for accessibility */
+.gall:focus-visible {
+  outline: 3px solid var(--colorSecondary);
+  outline-offset: 2px;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .gall:hover {
+    transform: translateY(-10px) scale(1.02);
+  }
+
+  .gall:hover img {
+    transform: scale(1.1);
+  }
+}
