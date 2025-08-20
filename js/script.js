@@ -35,3 +35,42 @@ if (leadModal) {
     }
   });
 }
+
+// Gallery lightbox functionality
+const galleryItems = document.querySelectorAll(".gallery-item");
+galleryItems.forEach((item) => {
+  item.addEventListener("click", function () {
+    const imgSrc = this.querySelector("img").getAttribute("src");
+    const imgAlt = this.querySelector("img").getAttribute("alt");
+
+    // Create modal for lightbox
+    const lightboxModal = document.createElement("div");
+    lightboxModal.classList.add("modal", "fade");
+    lightboxModal.id = "galleryLightbox";
+    lightboxModal.setAttribute("tabindex", "-1");
+    lightboxModal.setAttribute("aria-hidden", "true");
+
+    lightboxModal.innerHTML = `
+                        <div class="modal-dialog modal-dialog-centered modal-lg">
+                            <div class="modal-content bg-dark">
+                                <div class="modal-header border-0">
+                                    <h5 class="modal-title text-white">${imgAlt}</h5>
+                                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <img src="${imgSrc}" class="img-fluid" alt="${imgAlt}">
+                                </div>
+                            </div>
+                        </div>
+                    `;
+
+    document.body.appendChild(lightboxModal);
+
+    const modal = new bootstrap.Modal(lightboxModal);
+    modal.show();
+
+    lightboxModal.addEventListener("hidden.bs.modal", function () {
+      lightboxModal.remove();
+    });
+  });
+});
